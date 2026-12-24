@@ -1,0 +1,30 @@
+# ============================================================
+#  AuroraTweaks - 極光伺服器小設定合集
+#  每個設定都可以用 true / false 開關，改完要重開伺服器才會生效。
+# ============================================================
+
+geyser:
+  # 關閉 Geyser 的 RakNet 速率限制 (原本的 DisableRateLimit 插件)
+  # 基岩版玩家多或網路不穩時，避免被 Geyser 誤判為洗封包而斷線
+  disable-raknet-rate-limit: true
+
+connection-throttle:
+  # 關閉 bukkit.yml 的 connection-throttle 連線頻率限制 (原本的 ThrottleOff 插件)
+  # 同一個 IP 短時間內重新連線不會被擋 (Geyser 的基岩版玩家都從同一個 IP 進來)
+  # 只改記憶體中的設定，bukkit.yml 檔案不會被修改
+  disable: true
+
+merchant-return:
+  # 背包滿的時候關閉交易介面 (Shopkeepers 商店、村民)，交易欄放不下的物品
+  # 先放進背包，放不下的掉在腳下 (只有本人撿得到)，不會因為撿不起來或禁止丟棄而消失
+  enabled: true
+  # 聊天室提示，{amount} 是物品數量；留空 = 不提示
+  message-dropped: "&e[交易] &f背包滿了，交易欄的 &e{amount} &f個物品掉在你腳下 (只有你撿得到)，請清出空間後撿起來。"
+
+skin-placeholder:
+  # PlaceholderAPI 佔位符 %auroratweaks_skin_url%：回傳玩家目前皮膚的貼圖網址
+  # 用在 DecentHolograms：#SMALLHEAD: PLAYER_HEAD (%auroratweaks_skin_url%)
+  # 直接用貼圖組頭顱，不會去查 Mojang，基岩版玩家不會再噴查詢失敗的警告
+  enabled: true
+  # 玩家沒有皮膚資料時 (例如基岩版剛進服) 改用這個貼圖網址，預設是 Steve
+  fallback-texture: "http://textures.minecraft.net/texture/31f477eb1a7beee631c2ca64d06f8f68fa93a3386d04452ab27f43acdf1b60cb"

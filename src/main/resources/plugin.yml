@@ -1,0 +1,9 @@
+name: AuroraTweaks
+version: ${project.version}
+main: clre20.auroraTweaks.AuroraTweaks
+api-version: '1.21'
+# 要在 Geyser 之前載入，才能在它啟動前設定系統屬性
+load: STARTUP
+softdepend: [ PlaceholderAPI ]
+description: 極光伺服器的小設定合集 (取代 DisableRateLimit、ThrottleOff；交易介面退回物品；皮膚貼圖佔位符)
+authors: [ Clre20 ]
