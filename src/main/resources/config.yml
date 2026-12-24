@@ -28,3 +28,9 @@ skin-placeholder:
   enabled: true
   # 玩家沒有皮膚資料時 (例如基岩版剛進服) 改用這個貼圖網址，預設是 Steve
   fallback-texture: "http://textures.minecraft.net/texture/31f477eb1a7beee631c2ca64d06f8f68fa93a3386d04452ab27f43acdf1b60cb"
+
+update-checker:
+  # 伺服器啟動時檢查 GitHub 是否有新版本（非同步，不影響開服）
+  check-on-startup: true
+  # 具備 auroratweaks.version 權限的管理員登入 3 秒後，若有新版本會收到提醒（有 HttpHub 時由它統一提醒）
+  notify-on-join: true

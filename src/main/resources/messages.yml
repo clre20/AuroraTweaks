@@ -1,0 +1,34 @@
+# ============================================================
+#  AuroraTweaks 訊息檔
+#  支援 & 色碼與 {變數}；留空 = 不顯示。缺少的項目會在啟動或重載時自動補上。
+# ============================================================
+
+prefix: "&8[&bAuroraTweaks&8] "
+
+command:
+  no-permission: "&c你沒有權限使用這個指令。"
+  reloaded: "&a已重新載入 config.yml 與 messages.yml（開關類設定要重開伺服器才會生效）。"
+  help:
+    - "&b&lAuroraTweaks &7指令"
+    - "&f/{label} reload &7- 重新載入設定"
+    - "&f/{label} version &7- 檢查更新"
+    - "&f/{label} attr <玩家|UUID> <屬性> <名稱> remove &7- 移除屬性修飾器"
+    - "&f/{label} attr <玩家|UUID> <屬性> <名稱> <數值> <運算> &7- 新增或取代屬性修飾器"
+
+attr:
+  usage: "&c用法：/{label} attr <玩家|UUID> <屬性> <名稱> remove 或 /{label} attr <玩家|UUID> <屬性> <名稱> <數值> <add_value|add_multiplied_base|add_multiplied_total>"
+  player-offline: "&c找不到在線玩家 &f{player}&c。"
+  bad-attribute: "&c沒有這個屬性：&f{value}"
+  bad-key: "&c修飾器名稱格式不對：&f{value}&c（例如 penguin:core_hp）"
+  bad-amount: "&c數值不對：&f{value}&c（要是數字，絕對值不超過 {max}）"
+  bad-operation: "&c運算方式不對：&f{value}&c（add_value、add_multiplied_base、add_multiplied_total）"
+  not-supported: "&c{player} 沒有 {value} 這個屬性。"
+
+update:
+  checking: "&7正在檢查更新…"
+  outdated: "&e有新版本 &fv{latest}&e（目前 v{current}）：&f{url}"
+  up-to-date: "&a目前已是最新版本 v{current}。"
+  dev-build: "&b目前版本 v{current} 比 GitHub 最新版 v{latest} 新（開發版）。"
+  no-release: "&7GitHub 尚未發布任何 Release，目前版本 v{current}。"
+  failed: "&c檢查更新失敗，請稍後再試。"
+  join-notify: "&eAuroraTweaks 有新版本 &fv{latest}&e（目前 v{current}）：&f{url}"

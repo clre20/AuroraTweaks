@@ -4,6 +4,31 @@ main: clre20.auroraTweaks.AuroraTweaks
 api-version: '1.21'
 # 要在 Geyser 之前載入，才能在它啟動前設定系統屬性
 load: STARTUP
-softdepend: [ PlaceholderAPI ]
-description: 極光伺服器的小設定合集 (取代 DisableRateLimit、ThrottleOff；交易介面退回物品；皮膚貼圖佔位符)
+softdepend: [ PlaceholderAPI, HttpHub ]
+description: 極光伺服器的小設定合集 (取代 DisableRateLimit、ThrottleOff；交易介面退回物品；皮膚貼圖佔位符；不洗版的屬性指令)
 authors: [ Clre20 ]
+website: https://github.com/clre20/AuroraTweaks
+
+commands:
+  auroratweaks:
+    description: AuroraTweaks 主指令
+    usage: /<command> help
+    aliases: [ atweaks ]
+
+permissions:
+  auroratweaks.*:
+    description: AuroraTweaks 所有權限
+    default: op
+    children:
+      auroratweaks.reload: true
+      auroratweaks.version: true
+      auroratweaks.attr: true
+  auroratweaks.reload:
+    description: 重新載入 config.yml 與 messages.yml
+    default: op
+  auroratweaks.version:
+    description: 檢查更新，並在登入時收到新版本提醒
+    default: op
+  auroratweaks.attr:
+    description: 用 /auroratweaks attr 加減屬性修飾器（給 Skript 用，成功時不輸出）
+    default: op
